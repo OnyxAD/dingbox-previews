@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "package-4-v1",
+        "title":  "DingBox Games | Package 4",
+        "summary":  "Explore the artwork, gameplay and development behind seven portfolio case studies.",
+        "url":  "https://onyxad.github.io/dingbox-previews/package-4-v1/",
+        "updatedAt":  "2026-12-05T17:21:40.1394974+00:00"
+    },
+    {
         "slug":  "package-3-v2",
         "title":  "DingBox Games | Package 3 v2",
         "summary":  "Explore our original games and the games and apps we build with clients.",
