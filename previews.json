@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "package-3-v2",
+        "title":  "DingBox Games | Package 3 v2",
+        "summary":  "Explore our original games and the games and apps we build with clients.",
+        "url":  "https://onyxad.github.io/dingbox-previews/package-3-v2/",
+        "updatedAt":  "2026-12-05T16:50:25.0204279+00:00"
+    },
+    {
         "slug":  "package-3",
         "title":  "DingBox Games | Package 3",
         "summary":  "Browse the eight project briefs, the Galactic Realms banner, the captioned Guirao artwork and client testimonials.",
