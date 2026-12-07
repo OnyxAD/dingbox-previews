@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "galactic-realms-playtest",
+        "title":  "DingBox Games - Galactic Realms In Playtest",
+        "summary":  "Update Galactic Realms card to show In Playtest",
+        "url":  "https://onyxad.github.io/dingbox-previews/galactic-realms-playtest/",
+        "updatedAt":  "2026-12-07T18:12:26.5543158+00:00"
+    },
+    {
         "slug":  "package-4-v4",
         "title":  "DingBox Games - Package 4 v4",
         "summary":  "Package 4 v4: Two-line hero headline layout with upgraded project pages",
