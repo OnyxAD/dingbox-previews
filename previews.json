@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "package-6-v1",
+        "title":  "DingBox Games - Package 6 v1",
+        "summary":  "Portfolio intro wording update on Package 5 v2 baseline",
+        "url":  "https://onyxad.github.io/dingbox-previews/package-6-v1/",
+        "updatedAt":  "2026-12-08T05:36:01.6950443+00:00"
+    },
+    {
         "slug":  "package-5-v2",
         "title":  "DingBox Games - Package 5 v2",
         "summary":  "Combined Package 5 improvements and Galactic Realms In Playtest update",
