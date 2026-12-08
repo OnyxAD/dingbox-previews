@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "package-5-v2",
+        "title":  "DingBox Games - Package 5 v2",
+        "summary":  "Combined Package 5 improvements and Galactic Realms In Playtest update",
+        "url":  "https://onyxad.github.io/dingbox-previews/package-5-v2/",
+        "updatedAt":  "2026-12-08T05:02:15.2000482+00:00"
+    },
+    {
         "slug":  "package-5-v1",
         "title":  "DingBox Games | Package 5 v1",
         "summary":  "Review the client inquiry prompt, project sharing cards, portfolio headings and artwork viewer.",
