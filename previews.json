@@ -1,5 +1,12 @@
 [
     {
+        "slug":  "package-10",
+        "title":  "DingBox Games Package 10",
+        "summary":  "Punctuation cleanup across the homepage and all other routes.",
+        "url":  "https://onyxad.github.io/dingbox-previews/package-10/",
+        "updatedAt":  "2026-12-30T01:47:36.3231262+00:00"
+    },
+    {
         "slug":  "package-9",
         "title":  "DingBox Games Package 9 v3",
         "summary":  "Consolidated Package 9 preview with Dingaloo Civilization release-channel metadata.",
